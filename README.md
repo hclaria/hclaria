@@ -107,7 +107,7 @@ My specialization is infrastructure, but I never stopped coding. I write Go, Pyt
 | 2025+ | 1inch | Sr. DevOps Engineer | Making DeFi infra boring (in the good way) |
 | 2023–2025 | Deloitte | Director / Staff DevOps Engineer | Cloud & AI transformation for enterprises |
 | 2020–2023 | SKALE-5 | Chief Operating Officer | Led 16 engineers, 30+ clients, got acquired |
-| 2018–2020 | Fieldbox.AI | Head of IT Engineering | Cloud-native migrations for data science |
+| 2018–2020 | Fieldbox.AI | Head of IT Engineering | Cloud-native platform for data-science use-cases |
 | 2011–2018 | Naitways | Director of hosting services | ISP, datacenter, actually racking physical toys |
 
 ## Outside of work
