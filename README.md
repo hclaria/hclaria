@@ -1,17 +1,38 @@
 # Hey there 👋
 
-I'm Hugo — a Senior DevOps / Platform Engineer based in France who's been keeping servers happy (and occasionally apologizing to them) for 15+ years.
+I'm Hugo, a T-shaped engineer based in France with deep roots in infrastructure and branches that reach into code, security, and leadership.
 
-I started my career racking actual servers in datacenters, building out an ISP's autonomous system and private fiber. Then I slowly migrated *myself* to the cloud — much like the hundreds of workloads I've helped move since.
+> **15+ years** in infrastructure · **Led teams of 16** · **Bare-metal to cloud-native** · **Web3/DeFi** · Writes Go, Python & TypeScript daily
 
-These days I design and operate infrastructure for **Web3 & DeFi** platforms, where uptime isn't just a metric — it's someone's liquidity.
+I've been tinkering with computers since I was a kid, got obsessed with hacking and security as a teenager, and never really stopped pulling things apart to understand how they work. That curiosity built a foundation that goes all the way down to the metal: racking servers, running fiber, designing network architectures (BGP, DNS, L2/L3/L4 load balancing), hardening Linux systems, and building automation long before "Infrastructure as Code" had a name.
+
+Straight out of engineering school, I joined a few friends to bootstrap an ISP and datacenter company from the ground up. When you're building a business from scratch, you wear every hat ; designing the network, negotiating contracts, racking the servers, writing the tooling.. and that's how the early leadership titles came about. The opportunities grew organically from there (COO, Head of Engineering, Director), but I never let those titles pull me away from the keyboard. Staying hands-on is how I've always built and kept trust with the people I manage.
+
+From there I moved up the stack : capacity planning, high-availability design and selling cloud migrations at scale.  
+I got into Kubernetes early, back when GKE was the only real managed offering and the rest of us were following *Kubernetes The Hard Way* as a manifesto, running clusters on bare-metal with Portworx for stateful storage on EMC VNX arrays. As managed offerings matured, I kept running Kubernetes everywhere I went, across AWS, Azure, GCP. So my experience isn't tied to a single cloud provider.
+
+Having started at the physical layer means I understand *why* things work, not just *how* to configure them. That's the kind of intuition you can't shortcut.
+
+My specialization is infrastructure, but I never stopped coding. I write Go, Python, TypeScript - whatever the problem calls for. These days I design and operate infrastructure for **Web3 & DeFi** platforms, where uptime isn't just a metric.
 
 ## What I'm up to
 
-- 🏗️ **Platform Engineering** — Building and securing Kubernetes clusters (EKS) at scale, with a GitOps-first approach (Flux, Argo). Currently deep in Istio service mesh, SPIFFE/mTLS, and workload identity federation.
-- 🌐 **Web3 Infrastructure** — Operating resilient multi-region infrastructure for DeFi services processing large-scale trading volumes. Cost optimization, observability, and not panicking when gas fees spike.
-- 👥 **Leadership** — Former engineering manager of 16 DevOps engineers. I've led teams through 24/7 ops rotations, enterprise cloud migrations, and a company acquisition (SKALE-5 → Deloitte). I still mentor and build high-performing teams, I just write more Terraform now.
-- 🔧 **Tinkering** — When I'm not in a terminal, I'm probably 3D printing something (Bambu A1), automating my house with Home Assistant, or building furniture in my workshop. My pool heat pump now has better observability than some production systems I've seen.
+- 🏗️ **Platform Engineering** : Building and securing Kubernetes clusters (EKS) at scale, with a GitOps-first approach (Flux, Argo). Currently deep in Istio service mesh, SPIFFE/mTLS, and workload identity federation.
+- 💻 **Still Coding** : Infrastructure is my backbone, but I'm hands-on in codebases daily. Whether it's writing operators in Go, building internal tooling, or shipping features for a personal project, I reach across the stack because that's where the interesting problems live.
+- 🌐 **Web3 Infrastructure** : Operating resilient multi-region infrastructure for DeFi services processing large-scale trading volumes. Cost optimization, observability, and not panicking when things get spicy.
+- 👥 **Leadership (as an IC)** : I've managed up to 16 DevOps engineers, led teams through 24/7 ops rotations, enterprise cloud migrations, and steered a company through acquisition (SKALE-5 → Deloitte). Today I'm an individual contributor by choice because DeFi/Web3 was an opportunity too exciting to pass up, even if it meant stepping off the management ladder. But the soft skills never switched off: I still mentor, collaborate across teams, navigate the politics, and try to steer momentum in the right direction. Whether the next chapter is IC or lead depends on how the wave-function collapses. 🎲
+- 🔧 **Tinkering** — When I'm not in a terminal, I'm probably 3D printing something, automating my house with Home Assistant, or fixing some stuff around the house. My solar panels setup now has better observability than some production systems I've seen.
+
+## Highlights
+
+| | |
+|---|---|
+| 🏢 **Built & ran an ISP** | Autonomous system, private fiber network, datacenter operations — from scratch to €6M revenue |
+| 📈 **Scaled teams** | Grew and managed a 16-engineer DevOps org across 30+ customers contracts, through a Deloitte acquisition |
+| ☁️ **Cloud migrations** | Led hundreds of workload migrations across AWS, Azure, and GCP for enterprise and startup clients |
+| 🔐 **Security-first mindset** | Years of passion for offensive security turned into a career-long habit of building hardened, zero-trust systems |
+| 🌍 **Web3 at scale** | Multi-region infrastructure for DeFi platforms processing large-scale daily trading volume |
+| 💰 **Cost engineering** | Consistent track record of reducing cloud spend 30-50% through architecture optimization and right-sizing |
 
 ## The toolbox
 
@@ -83,24 +104,20 @@ These days I design and operate infrastructure for **Web3 & DeFi** platforms, wh
 
 | When | Where | What | Vibe |
 |------|-------|------|------|
-| 2025+ | Web3/DeFi | Sr. DevOps Engineer | Making DeFi infra boring (in the good way) |
-| 2023–2025 | Deloitte | Staff DevOps Engineer | Cloud & AI transformation for enterprises |
-| 2020–2023 | SKALE-5 | Engineering Manager | Led 16 engineers, 30+ clients, got acquired |
-| 2018–2020 | Fieldbox.AI | DevOps & Software Engineer | Cloud-native migrations for data science |
-| 2011–2018 | Naitways | Head of Infrastructure | ISP, datacenter, €6M revenue, actual fiber |
+| 2025+ | 1inch | Sr. DevOps Engineer | Making DeFi infra boring (in the good way) |
+| 2023–2025 | Deloitte | Director / Staff DevOps Engineer | Cloud & AI transformation for enterprises |
+| 2020–2023 | SKALE-5 | Chief Operating Officer | Led 16 engineers, 30+ clients, got acquired |
+| 2018–2020 | Fieldbox.AI | Head of IT Engineering | Cloud-native migrations for data science |
+| 2011–2018 | Naitways | Director of hosting services | ISP, datacenter, actually racking physical toys |
 
 ## Outside of work
 
-🧗 Sport climbing — 7B bouldering / 6B+ lead  
+🧗 Sports Climbing and Bouldering  
 🖨️ 3D printing enthusiast  
 🏠 Home automation addict  
-🪚 Occasional woodworker  
+🪚 Janitor of my own house  
 🇫🇷 French native · English fluent
 
 ## Let's talk
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hclaria)
-
----
-
-*"Infrastructure is like plumbing — nobody notices it until it breaks, and then suddenly everyone's an expert."*
